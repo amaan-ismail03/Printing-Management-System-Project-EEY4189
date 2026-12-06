@@ -1,0 +1,170 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color: black;
+    margin: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* product image and selection form container */
+.item-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 24px;
+    margin: 20px auto;
+    max-width: 1200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    background-color: #c6defc;
+}
+
+.item-container img {
+    width: 40%;
+    max-width: 420px;
+    height: auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+/* product heading */
+.item-container h2 {
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+/* product information and selection form */
+.selection-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* product form */
+.form-container {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 18px;
+    row-gap: 16px;
+    align-items: center;
+    font-size: 18px;
+}
+
+.form-container label {
+    white-space: nowrap;
+}
+
+.form-container label[for="instructions"] {
+    align-self: start;
+    padding-top: 6px;
+}
+
+
+/* input fields */
+.form-container input[type="text"],
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    max-width: 420px;
+    background-color: white;
+    color: #1f2937;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    box-sizing: border-box;
+}
+
+/* file upload input */
+.form-container .file-upload {
+    width: 100%;
+    max-width: 420px;
+    color: white;
+    font-size: 14px;
+}
+
+/* form actions */
+.form-container .form-actions {
+    grid-column: 2;
+    margin-top: 4px;
+}
+
+/* Add to Cart button */
+.form-container .addToCartBtn {
+    background-color: rgb(0, 201, 0);
+    padding: 10px 24px;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+    font-weight: normal;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-container .addToCartBtn:hover {
+    background-color: #00af00;
+}
+
+/* Breadcrumb navigation */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 1200px;
+    margin: 20px auto 0;
+    padding: 0 4px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.breadcrumb a {
+    color: #0f4c5c;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb-sep,
+.breadcrumb [aria-current="page"] {
+    color: #2b4c59;
+}
+
+/* stock status styling */
+.stock-status {
+    margin: 4px 0 16px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* indicate in stock product */
+.stock-in_stock {
+    color: #00af00;
+}
+
+/* indicate low stock product */
+.stock-low_stock {
+    color: #3198ec;
+}
+
+/* indicate out of stock product */
+.stock-out_of_stock {
+    color: #e82e2e;
+}
+
+.addToCartBtn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    pointer-events: none;
+}
