@@ -1,0 +1,235 @@
+/* Universal selector gives baseline reset to all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Main page canvas */
+body {
+    background-color: #bfd6f6;
+    color: #111827;
+    min-height: 100vh;
+    padding: 28px 36px 48px;
+}
+
+/* Header bar sitting directly on the blue background */
+.header {
+    max-width: 1320px;
+    margin: 0 auto 22px;
+    padding: 6px 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+/* Page heading in the header */
+.header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #000000;
+}
+
+/* Container for header navigation links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Styled navigation buttons/links in the header */
+.nav-btn,
+.nav-links a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #99c2ff;
+    color: #000000;
+    border: 1px solid #6b9fe8;
+    border-radius: 8px;
+    padding: 9px 18px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+/* Hover state for header links/buttons */
+.nav-btn:hover,
+.nav-links a:hover {
+    background-color: #82b4ff;
+}
+/* Active (pressed) state for header links/buttons */
+.nav-btn:active,
+.nav-links a:active {
+    transform: translateY(1px);
+}
+
+/*layout for success and error alert banners */
+.alert-success,
+.alert-error {
+    max-width: 1320px;
+    margin: 0 auto 16px;
+    padding: 10px 14px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    border-radius: 8px;
+}
+/* Success feedback styling */
+.alert-success {
+    color: #14532d;
+    background-color: rgba(220, 252, 231, 0.55);
+    border-left: 4px solid #16a34a;
+}
+/* Error feedback styling */
+.alert-error {
+    color: #7f1d1d;
+    background-color: rgba(254, 226, 226, 0.55);
+    border-left: 4px solid #dc2626;
+}
+/* Bullet list inside error alerts */
+.alert-error ul {
+    padding-left: 20px;
+}
+
+/* Main inventory table card */
+table {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #9bb8e0;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+/* Table header container */
+thead {
+    background-color: #eaf2fd;
+}
+
+/* Table header cells */
+th {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: #111827;
+    border-bottom: 1px solid #cbd5e1;
+    white-space: nowrap;
+}
+
+/* Table data cells */
+td {
+    padding: 14px 16px;
+    font-size: 0.9rem;
+    color: #1f2937;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+}
+
+/* Last row in table body */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Row hover state */
+tbody tr:hover {
+    background-color: #f8fbff;
+}
+
+/* Stock Status Badges */
+[class^="status-"] {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+/* in-stock badge colors  */
+.status-ok,
+.status-in_stock,
+.status-healthy {
+    background-color: #dcfce7;
+    color: #166534;
+}
+/* Low-stock warning badge colors  */
+.status-low,
+.status-low_stock {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+/* Out-of-stock alert badge colors */
+.status-out,
+.status-out_of_stock {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Inline stock adjustment form inside each row */.adjust-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Dropdown and number inputs inside the adjustment form */
+.adjust-form select,
+.adjust-form input[type="number"] {
+    padding: 8px 10px;
+    font-size: 0.86rem;
+    color: #111827;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Compact width for numeric inputs */
+.adjust-form input[type="number"] {
+    width: 82px;
+}
+/* Focus ring when editing mode, quantity,threshold */
+.adjust-form select:focus,
+.adjust-form input[type="number"]:focus {
+    border-color: #6b9fe8;
+    box-shadow: 0 0 0 3px rgba(107, 159, 232, 0.2);
+}
+
+/* Submit button inside the adjustment form */
+.adjust-form button {
+    padding: 8px 16px;
+    background-color: #99c2ff;
+    color: #000000;
+    border: 1px solid #6b9fe8;
+    border-radius: 8px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Hover state for Update button */
+.adjust-form button:hover {
+    background-color: #82b4ff;
+}
+/* Active state for Update button */
+.adjust-form button:active {
+    transform: translateY(1px);
+}
+/* Responsive adjustments for screens 768px wide or narrower */
+@media (max-width: 768px) {
+    body {
+        padding: 16px;
+    }
+
+    .header h1 {
+        font-size: 1.35rem;
+    }
+}
