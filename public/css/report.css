@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Base page styling */
+body {
+    background-color: #ffffff;
+    color: #111827;
+    line-height: 1.6;
+}
+
+/* Outer container around the report card */
+.reports-wrapper {
+    max-width: 960px;
+    margin: 36px auto 60px;
+    padding: 0 20px;
+}
+
+/* Soft Sky-Blue Card Container */
+.reports-card {
+    background-color: #cce0fa;
+    border-radius: 22px;
+    padding: 40px 44px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+/* Main report heading */
+.reports-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 28px;
+    letter-spacing: -0.4px;
+}
+
+/* White Summary Card with Divided Metric Rows */
+.report-summary-box {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 8px 32px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Individual metric row (label on left, value on right) */
+.report-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eef2f6;
+}
+
+/* Final metric row */
+.report-row:last-child {
+    border-bottom: none;
+}
+/* Metric description text like Sales Today, Daily Revenue*/
+.report-label {
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: #374151;
+}
+
+/* Metric figure / currency readout */
+.report-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #000000;
+    text-align: right;
+}
+
+/* Footer & Green Pill Button */
+.reports-footer {
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+}
+
+/* Green pill button linking back to /admin */
+.btn-admin-dashboard {
+    display: inline-block;
+    background-color: #28c744;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px 34px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(40, 199, 68, 0.25);
+    transition:
+        background-color 0.2s ease,
+        transform 0.1s ease;
+}
+/* Hover state for the Admin Dashboard button */
+.btn-admin-dashboard:hover {
+    background-color: #22b03b;
+}
+/* Active (pressed) state for the Admin Dashboard button */
+.btn-admin-dashboard:active {
+    transform: scale(0.98);
+}
+
+/* Mobile adjustments for screens 640px wide or narrower */
+@media (max-width: 640px) {
+    .reports-card {
+        padding: 26px 20px;
+    }
+/* Reduces summary box horizontal padding on small screens */
+    .report-summary-box {
+        padding: 6px 20px;
+    }
+/* Stacks label above value on narrow screens */
+    .report-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        padding: 15px 0;
+    }
+/* Left-aligns values when stacked vertically */
+    .report-value {
+        text-align: left;
+    }
+}

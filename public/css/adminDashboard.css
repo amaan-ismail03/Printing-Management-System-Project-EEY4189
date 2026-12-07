@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Base page styling */
+body {
+    color: #000000;
+    background: #ffffff;
+}
+/* Header & Navigation */
+.main-header {
+    background-color: #000;
+    color: #fff;
+    padding: 12px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    height: 58px;
+    z-index: 1000;
+}
+/* logo image inside the header */
+.logo-img {
+    height: 80px;
+    width: auto;
+    display: block;
+}
+/* Navigation menu list */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+/* Navigation links */
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: opacity 0.3s;
+}
+.navbar a:hover {
+    opacity: 0.7;
+}
+/* Right-side action area in the header */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+/* Optional login link styling */
+.login-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+.login-link:hover {
+    color: #8bbaf3;
+}
+/* Profile avatar image */
+.user-profile img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #fff;
+    display: block;
+    object-fit: cover;
+}
+
+/* Page Layout & Card */
+.page {
+    max-width: 1290px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+/* Breadcrumb trail above the card */
+.breadcrumb {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+}
+/* Links inside the breadcrumb */
+.breadcrumb a {
+    color: #4a63d6;
+    text-decoration: none;
+}
+/* Main dashboard container box */
+.card {
+    background: #c9dffa;
+    border-radius: 24px;
+    padding: 40px 50px 45px;
+}
+/* Dashboard heading */
+.card h2 {
+    margin: 0 0 25px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+/* ---------- Alerts ---------- */
+
+/* alert banner styling */
+.alert {
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    background: #fff;
+}
+/* Success alert */
+.alert-success {
+    border-left: 5px solid #1b8a1b;
+    color: #1b8a1b;
+}
+/* Error*/
+.alert-error {
+    border-left: 5px solid #c62828;
+    color: #c62828;
+}
+/* Bullet list inside error alt*/
+.alert-error ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+
+/* ---------- Table ---------- */
+
+/* Wrapper around the orders table */
+.table-wrap {
+    background: #fff;
+    border-radius: 16px;
+    padding: 12px;
+    overflow-x: auto;
+}
+/* Orders data table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+/* Table header and body cells */
+th,
+td {
+    padding: 14px 12px;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid #e3e8f0;
+    white-space: nowrap;
+}
+/* Table header cells */
+th {
+    font-size: 16px;
+    font-weight: 700;
+    background: #f4f8fe;
+}
+/* Top-left corner of the table */
+th:first-child {
+    border-top-left-radius: 10px;
+}
+/* Top-right corner of the table */
+th:last-child {
+    border-top-right-radius: 10px;
+}
+/* Last row in table body */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+/* Table row hover effect */
+tbody tr:hover td {
+    background: #f8fbff;
+}
+/* Empty orders message cell */
+td.empty {
+    text-align: center;
+    color: #666;
+    padding: 30px;
+}
+
+/* ---------- Form controls ---------- */
+
+
+/* Status dropdown menus */
+select {
+    font-family: inherit;
+    font-size: 14px;
+    padding: 9px 10px;
+    background: #e9e9ed;
+    border: 1px solid #c4c4c8;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Focused dropdown state */
+select:focus {
+    outline: 2px solid #6b9cf0;
+    outline-offset: 1px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.15s;
+}
+/* Blue button variant like View file) */
+.btn-blue {
+    background: #6b9cf0;
+}
+
+/* Blue button hover state */
+.btn-blue:hover {
+    background: #4f84e6;
+}
+/* Green button variant like, Download, Reports, Inventory */
+.btn-green {
+    background: #2ecc2e;
+}
+/* Green button hover state */
+.btn-green:hover {
+    background: #25b025;
+}
+
+/*  pill-shaped action buttons */
+.btn-pill {
+    padding: 16px 38px;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Container for View and Download file buttons */
+.file-actions {
+    display: flex;
+    gap: 8px;
+}
+/* Footer button group below the table */
+.footer-actions {
+    margin-top: 35px;
+}
+/* the updated one ne */
+.btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+/* Red button variant for actions like Cancel */
+.btn-red {
+    background: #dc2626;
+}
+/* Red button hover state */
+.btn-red:hover {
+    background: #b91c1c;
+}
+
+/* Styles applied on screens 800px wide or narrower */
+@media (max-width: 800px) {
+    .navbar {
+        padding: 0 16px;
+    }
+/* Hides the navigation bar on narrow screens */
+    .nav-links {
+        display: none;
+    }
+/* Reduces card padding and corner radius on smaller screens */
+    .card {
+        padding: 25px 18px 30px;
+        border-radius: 18px;
+    }
+/* Scales down the dashboard title on smaller screens */
+    .card h2 {
+        font-size: 34px;
+    }
+}
